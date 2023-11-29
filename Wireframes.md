@@ -1,6 +1,13 @@
 # Splash Page
 <img width="567" alt="Screenshot 2023-11-29 at 1 17 25 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/0d4f2de2-0a16-44e4-910f-abd5e29a234a">
 
+# Sign Up
+<img width="566" alt="Screenshot 2023-11-29 at 5 18 54 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/36749bd0-db36-4da8-bfa8-378fede93e1e">
+
+# Log In 
+<img width="564" alt="Screenshot 2023-11-29 at 5 19 07 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/3ae3550a-25f2-4b2d-9e11-03e2d967fa9f">
+
+
 # My Trips
 <img width="570" alt="Screenshot 2023-11-29 at 1 17 41 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/3e31dd73-3869-42b1-9b1d-6c1884e23759">
 
