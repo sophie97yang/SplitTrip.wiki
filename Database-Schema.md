@@ -1,1 +1,1 @@
-<img width="718" alt="Screenshot 2023-11-29 at 5 04 28 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/691d7650-547c-4498-8bb7-fd82f042329d">
+<img width="565" alt="Screenshot 2023-11-29 at 10 56 35 AM" src="https://github.com/sophie97yang/SplitTrip/assets/129304831/3c95c8c6-fc93-43fe-8b03-7d37be80ce00">
