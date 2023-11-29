@@ -45,14 +45,14 @@
 * As an authenticated user, I should be able to view the trip balance and what all group members owe,get,back and if they are settled up in the trip
 * An unauthenticated user or a user that is not involved in the trip should NOT be able to access any routes that involve expenses. I will be redirected to the login page.
 
-# Feature 3 - Itinerary - Partial CRUD
+## Feature 3 - Itinerary - Partial CRUD
 * As an authenticated user, I am able to create an itinerary for my trips. 
    * This includes trips that I have created or have been invited to join. 
 * As an authenticated user, I am able to view all itineraries created for my trips. 
 * As an authenticated user, I am able to perform an action (book) & expense any of the itineraries created for my trips. 
 * An unauthenticated user or a user that is not involved in the trip should not be able to access any routes that involve itineraries. I will be redirected to the login page.
 
-# Feature 4 - Bookings(Hotels,Restaurants,Things To Do) - Partial CRUD
+## Feature 4 - Bookings(Hotels,Restaurants,Things To Do) - Partial CRUD
 * As an authenticated user, I am able to view possible bookings for places that are near my upcoming trips or all possible bookings.
    * This includes trips that I have created or have been invited to join. 
 * As an authenticated user, I am able to add the booking as an itinerary to my trips. 
