@@ -10,12 +10,12 @@
   * Delete an Expense for a Trip
   * Settle your Expense for a Trip
 * Feature 3: Itinerary 
- * View all Itineraries for a Trip
- * Create an Itinerary (Move Booking to your trip) for a Trip
- * Perform a booking and Expense an Itinerary for a Trip
+  * View all Itineraries for a Trip
+  * Create an Itinerary (Move Booking to your trip) for a Trip
+  * Perform a booking and Expense an Itinerary for a Trip
 * Feature 4: Bookings (Things to Do, Restaurants, Hotels)
- * View all possible Bookings
- * View all possible Bookings nearby your Trip
+  * View all possible Bookings
+  * View all possible Bookings nearby your Trip
 
 * Future Implementations 
   * Create/Update/Delete Comments on Trips/Expenses
